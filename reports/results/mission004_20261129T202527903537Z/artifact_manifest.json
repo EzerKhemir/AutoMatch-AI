@@ -1,0 +1,18 @@
+{
+  "reports/results/mission004_20261129T202527903537Z/cross_validation.json": "df989f290cc6723b05ef38235e582d6dde89953fc7d2b91ebfb156218dab5ddb",
+  "reports/results/mission004_20261129T202527903537Z/mlp.joblib": "52611efe30dcca8c6d76fa267fb1b674d73bfc9adb268aecd8bb82095fa2a185",
+  "reports/results/mission004_20261129T202527903537Z/observation_alignment.json": "f6848d07658a86a0b5354c8550fe0947d9ecb08eefd836c47d06956874181ee5",
+  "reports/results/mission004_20261129T202527903537Z/results.json": "8083f4c84b5dd33804c6a9a78065dcf5216cd404f711a8704d56b87772ffabc7",
+  "reports/results/mission004_20261129T202527903537Z/test_predictions.csv": "a2227646f1da0c4d96e02dee85e819111fb314e9ca95bdd80dc3c685b3972de9",
+  "reports/results/mission004_20261129T202527903537Z/source_snapshot/mlp_experiment.py": "70829fef84207c316a43bf7c1e52ddcb2d2943ab820438a1a931267fdbe2d6f6",
+  "reports/results/mission004_20261129T202527903537Z/source_snapshot/mlp_figures.py": "137bc6e69ccfab476767d13bd4490df354b9a0a2a5d0ffa1e938dbf88f5bfb6f",
+  "reports/results/mission004_20261129T202527903537Z/source_snapshot/requirements.txt": "0343ab9fbe466458b277adc712ff14a551c93ce9b5977eb273121482bff1aa62",
+  "reports/figures/mission004_20261129T202527903537Z/perte_entrainement_mlp.png": "e537daa89b14ae8d64b8faa243dc27bcfd08f69c5abdb67fc40b455842270c84",
+  "reports/figures/mission004_20261129T202527903537Z/matrice_confusion_mlp.png": "ba2d2bbaba4791d00e460137e27eb1785b081cc7ee707b2781b825b536e3efb7",
+  "reports/figures/mission004_20261129T202527903537Z/comparaison_accuracy.png": "bf2ca70a3cd8c5be435b34841dfafa1fd51d7e2f71a76ec8fa0ba72e8bb1c173",
+  "reports/figures/mission004_20261129T202527903537Z/comparaison_f1_macro.png": "660605dc48d55c077582c334cc3a233881f08c1695b4cd78c471abdff6b5c9f1",
+  "reports/figures/mission004_20261129T202527903537Z/comparaison_f1_classes.png": "9b358b84887ac1654abd213a6d028a3d506bc56fff9c65f3a90bce51905fdfb8",
+  "reports/figures/mission004_20261129T202527903537Z/validation_mlp.png": "452dda7f4006bb5bbf3ec11a989764e82fce8eae0132bd173cb5c12134fcce90",
+  "models/mlp.joblib": "52611efe30dcca8c6d76fa267fb1b674d73bfc9adb268aecd8bb82095fa2a185",
+  "reports/results/mlp_metrics.json": "8083f4c84b5dd33804c6a9a78065dcf5216cd404f711a8704d56b87772ffabc7"
+}

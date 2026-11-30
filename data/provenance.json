@@ -1,0 +1,19 @@
+{
+  "source": "https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes",
+  "api_download": "https://www.kaggle.com/api/v1/datasets/download/adityadesai13/used-car-dataset-ford-and-mercedes",
+  "download_date_local": "2026-11-29",
+  "archive_sha256": "1f1b849d2bf44d084cbc1306477cfec878d7b713dc38db93dcffbea86f9371f5",
+  "version": 3,
+  "license": "CC0: Public Domain",
+  "authentication_required": false,
+  "archive_bytes": 1152744,
+  "transformations": [
+    "CSV bruts inchangés",
+    "Neuf fichiers par marque retenus en mémoire",
+    "Quatre variantes Focus/Classe C exclues de la fusion",
+    "tax(£) renommé tax en mémoire",
+    "Espaces externes des modèles supprimés en mémoire",
+    "Marque et provenance ajoutées en mémoire",
+    "Aucune ligne supprimée"
+  ]
+}

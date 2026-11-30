@@ -1,0 +1,1068 @@
+{
+  "run_id": "mission005_20261129T205320449536Z",
+  "profiles": [
+    {
+      "name": "Petit budget essence",
+      "result": {
+        "preferences": {
+          "max_budget_gbp": 8000,
+          "fuel_type": "Petrol",
+          "transmission": "Manual",
+          "min_year": 2014,
+          "max_mileage": 65000,
+          "priority": "Budget économique"
+        },
+        "catalogue": {
+          "path": "data/processed/mission003_20261129T195903294550Z_cleaned.csv",
+          "sha256": "53e616b54f1f9c281ca843b8230b752becbe28331f673bd3e97d6645c3a487d3",
+          "rows": 97711,
+          "reference_run_id": "mission003_20261129T195903294550Z",
+          "provenance": {
+            "source": "https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes",
+            "api_download": "https://www.kaggle.com/api/v1/datasets/download/adityadesai13/used-car-dataset-ford-and-mercedes",
+            "download_date_local": "2026-11-29",
+            "archive_sha256": "1f1b849d2bf44d084cbc1306477cfec878d7b713dc38db93dcffbea86f9371f5",
+            "version": 3,
+            "license": "CC0: Public Domain",
+            "authentication_required": false,
+            "archive_bytes": 1152744,
+            "transformations": [
+              "CSV bruts inchangés",
+              "Neuf fichiers par marque retenus en mémoire",
+              "Quatre variantes Focus/Classe C exclues de la fusion",
+              "tax(£) renommé tax en mémoire",
+              "Espaces externes des modèles supprimés en mémoire",
+              "Marque et provenance ajoutées en mémoire",
+              "Aucune ligne supprimée"
+            ]
+          }
+        },
+        "eligible_listings": 7304,
+        "eligible_groups": 142,
+        "invalid_base_rows_excluded": 0,
+        "diversity_enabled": true,
+        "diversity_group_fields": [
+          "brand",
+          "model",
+          "year",
+          "fuelType",
+          "transmission"
+        ],
+        "diversity_model_cap": 1,
+        "available_distinct_models": 44,
+        "collapsed_listings": 7260,
+        "representative_rule": "Best score, known weight, lower price, lower mileage, newer year, lexicographic fields and source row",
+        "normalization_bounds": {
+          "price": [
+            450.0,
+            159999.0
+          ],
+          "mileage": [
+            1.0,
+            323000.0
+          ],
+          "year": [
+            1970.0,
+            2020.0
+          ],
+          "mpg": [
+            6.0,
+            166.2
+          ]
+        },
+        "weights": {
+          "price": 0.7,
+          "mileage": 0.1,
+          "year": 0.1,
+          "mpg": 0.1
+        },
+        "message_fr": "Annonces historiques britanniques, pas des offres disponibles aujourd’hui.",
+        "recommendations": [
+          {
+            "brand": "Vauxhall",
+            "model": "Viva",
+            "year": 2017,
+            "mileage": 10900,
+            "fuelType": "Petrol",
+            "transmission": "Manual",
+            "engineSize": 1.0,
+            "mpg": 62.8,
+            "tax": 20,
+            "price": 3795,
+            "source_file": "vauxhall.csv",
+            "source_row": 6668,
+            "listing_id": "vauxhall.csv:6668",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 91.14056242986729,
+            "known_weight": 0.9999999999999999,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9790346539307674,
+                "weight": 0.7,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9662568614763514,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.94,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.3545568039950063,
+                "weight": 0.1,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 119,
+            "model_listing_count": 404,
+            "warnings": [],
+            "explanation_fr": "Vauxhall Viva : prix affiché 3795 GBP ; respecte le budget maximal de 8000 GBP ; carburant Essence (Petrol) demandé ; transmission manuelle (Manual) demandée ; année 2017 ≥ minimum 2014 ; kilométrage 10900 ≤ plafond 65000 miles présumés ; priorité « Budget économique », score pondéré 91.1406/100 ; composantes normalisées : price=0.9790 (poids 0.7), mileage=0.9663 (poids 0.1), year=0.9400 (poids 0.1), mpg=0.3546 (poids 0.1) ; meilleure annonce du groupe parmi 119 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 404 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable vauxhall.csv:6668 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Économique",
+              "mlp": "Économique"
+            }
+          },
+          {
+            "brand": "Toyota",
+            "model": "Aygo",
+            "year": 2017,
+            "mileage": 15666,
+            "fuelType": "Petrol",
+            "transmission": "Manual",
+            "engineSize": 1.0,
+            "mpg": 69.0,
+            "tax": 0,
+            "price": 5295,
+            "source_file": "toyota.csv",
+            "source_row": 3781,
+            "listing_id": "toyota.csv:3781",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 90.72191898962475,
+            "known_weight": 0.9999999999999999,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9696331534512909,
+                "weight": 0.7,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.951501397837145,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.94,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.39325842696629215,
+                "weight": 0.1,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 452,
+            "model_listing_count": 1015,
+            "warnings": [],
+            "explanation_fr": "Toyota Aygo : prix affiché 5295 GBP ; respecte le budget maximal de 8000 GBP ; carburant Essence (Petrol) demandé ; transmission manuelle (Manual) demandée ; année 2017 ≥ minimum 2014 ; kilométrage 15666 ≤ plafond 65000 miles présumés ; priorité « Budget économique », score pondéré 90.7219/100 ; composantes normalisées : price=0.9696 (poids 0.7), mileage=0.9515 (poids 0.1), year=0.9400 (poids 0.1), mpg=0.3933 (poids 0.1) ; meilleure annonce du groupe parmi 452 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 1015 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable toyota.csv:3781 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Économique",
+              "mlp": "Économique"
+            }
+          },
+          {
+            "brand": "Skoda",
+            "model": "Citigo",
+            "year": 2017,
+            "mileage": 10494,
+            "fuelType": "Petrol",
+            "transmission": "Manual",
+            "engineSize": 1.0,
+            "mpg": 68.9,
+            "tax": 145,
+            "price": 5997,
+            "source_file": "skoda.csv",
+            "source_row": 1552,
+            "listing_id": "skoda.csv:1552",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 90.56780797141388,
+            "known_weight": 0.9999999999999999,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9652332512268958,
+                "weight": 0.7,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9675138313121713,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.94,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.3926342072409489,
+                "weight": 0.1,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 143,
+            "model_listing_count": 350,
+            "warnings": [],
+            "explanation_fr": "Skoda Citigo : prix affiché 5997 GBP ; respecte le budget maximal de 8000 GBP ; carburant Essence (Petrol) demandé ; transmission manuelle (Manual) demandée ; année 2017 ≥ minimum 2014 ; kilométrage 10494 ≤ plafond 65000 miles présumés ; priorité « Budget économique », score pondéré 90.5678/100 ; composantes normalisées : price=0.9652 (poids 0.7), mileage=0.9675 (poids 0.1), year=0.9400 (poids 0.1), mpg=0.3926 (poids 0.1) ; meilleure annonce du groupe parmi 143 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 350 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable skoda.csv:1552 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Économique",
+              "mlp": "Économique"
+            }
+          },
+          {
+            "brand": "Volkswagen",
+            "model": "Polo",
+            "year": 2019,
+            "mileage": 5528,
+            "fuelType": "Petrol",
+            "transmission": "Manual",
+            "engineSize": 1.0,
+            "mpg": 52.3,
+            "tax": 150,
+            "price": 5528,
+            "source_file": "vw.csv",
+            "source_row": 8722,
+            "listing_id": "vw.csv:8722",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 90.29111734053144,
+            "known_weight": 0.9999999999999999,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9681727870434788,
+                "weight": 0.7,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9828884919148356,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.98,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.28901373283395754,
+                "weight": 0.1,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 1,
+            "model_listing_count": 181,
+            "warnings": [],
+            "explanation_fr": "Volkswagen Polo : prix affiché 5528 GBP ; respecte le budget maximal de 8000 GBP ; carburant Essence (Petrol) demandé ; transmission manuelle (Manual) demandée ; année 2019 ≥ minimum 2014 ; kilométrage 5528 ≤ plafond 65000 miles présumés ; priorité « Budget économique », score pondéré 90.2911/100 ; composantes normalisées : price=0.9682 (poids 0.7), mileage=0.9829 (poids 0.1), year=0.9800 (poids 0.1), mpg=0.2890 (poids 0.1) ; une seule annonce par marque–modèle retenue pour diversifier ; 181 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable vw.csv:8722 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Intermédiaire",
+              "mlp": "Intermédiaire"
+            }
+          },
+          {
+            "brand": "Volkswagen",
+            "model": "Up",
+            "year": 2018,
+            "mileage": 698,
+            "fuelType": "Petrol",
+            "transmission": "Manual",
+            "engineSize": 1.0,
+            "mpg": 68.9,
+            "tax": 145,
+            "price": 7950,
+            "source_file": "vw.csv",
+            "source_row": 12195,
+            "listing_id": "vw.csv:12195",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 90.21423789041619,
+            "known_weight": 0.9999999999999999,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9529924976026174,
+                "weight": 0.7,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9978420985823485,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.96,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.3926342072409489,
+                "weight": 0.1,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 23,
+            "model_listing_count": 432,
+            "warnings": [],
+            "explanation_fr": "Volkswagen Up : prix affiché 7950 GBP ; respecte le budget maximal de 8000 GBP ; carburant Essence (Petrol) demandé ; transmission manuelle (Manual) demandée ; année 2018 ≥ minimum 2014 ; kilométrage 698 ≤ plafond 65000 miles présumés ; priorité « Budget économique », score pondéré 90.2142/100 ; composantes normalisées : price=0.9530 (poids 0.7), mileage=0.9978 (poids 0.1), year=0.9600 (poids 0.1), mpg=0.3926 (poids 0.1) ; meilleure annonce du groupe parmi 23 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 432 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable vw.csv:12195 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Économique",
+              "mlp": "Économique"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Diesel à MPG élevé",
+      "result": {
+        "preferences": {
+          "max_budget_gbp": 18000,
+          "fuel_type": "Diesel",
+          "transmission": "Manual",
+          "min_year": 2016,
+          "max_mileage": 50000,
+          "priority": "Économie de carburant"
+        },
+        "catalogue": {
+          "path": "data/processed/mission003_20261129T195903294550Z_cleaned.csv",
+          "sha256": "53e616b54f1f9c281ca843b8230b752becbe28331f673bd3e97d6645c3a487d3",
+          "rows": 97711,
+          "reference_run_id": "mission003_20261129T195903294550Z",
+          "provenance": {
+            "source": "https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes",
+            "api_download": "https://www.kaggle.com/api/v1/datasets/download/adityadesai13/used-car-dataset-ford-and-mercedes",
+            "download_date_local": "2026-11-29",
+            "archive_sha256": "1f1b849d2bf44d084cbc1306477cfec878d7b713dc38db93dcffbea86f9371f5",
+            "version": 3,
+            "license": "CC0: Public Domain",
+            "authentication_required": false,
+            "archive_bytes": 1152744,
+            "transformations": [
+              "CSV bruts inchangés",
+              "Neuf fichiers par marque retenus en mémoire",
+              "Quatre variantes Focus/Classe C exclues de la fusion",
+              "tax(£) renommé tax en mémoire",
+              "Espaces externes des modèles supprimés en mémoire",
+              "Marque et provenance ajoutées en mémoire",
+              "Aucune ligne supprimée"
+            ]
+          }
+        },
+        "eligible_listings": 8688,
+        "eligible_groups": 277,
+        "invalid_base_rows_excluded": 0,
+        "diversity_enabled": true,
+        "diversity_group_fields": [
+          "brand",
+          "model",
+          "year",
+          "fuelType",
+          "transmission"
+        ],
+        "diversity_model_cap": 1,
+        "available_distinct_models": 95,
+        "collapsed_listings": 8593,
+        "representative_rule": "Best score, known weight, lower price, lower mileage, newer year, lexicographic fields and source row",
+        "normalization_bounds": {
+          "price": [
+            450.0,
+            159999.0
+          ],
+          "mileage": [
+            1.0,
+            323000.0
+          ],
+          "year": [
+            1970.0,
+            2020.0
+          ],
+          "mpg": [
+            6.0,
+            166.2
+          ]
+        },
+        "weights": {
+          "price": 0.1,
+          "mileage": 0.1,
+          "year": 0.1,
+          "mpg": 0.7
+        },
+        "message_fr": "Annonces historiques britanniques, pas des offres disponibles aujourd’hui.",
+        "recommendations": [
+          {
+            "brand": "Ford",
+            "model": "Fiesta",
+            "year": 2019,
+            "mileage": 4500,
+            "fuelType": "Diesel",
+            "transmission": "Manual",
+            "engineSize": 1.5,
+            "mpg": 88.3,
+            "tax": 145,
+            "price": 13199,
+            "source_file": "ford.csv",
+            "source_row": 6803,
+            "listing_id": "ford.csv:6803",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 64.82294515601318,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9200935135914359,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9860711643070103,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.98,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.5137328339575531,
+                "weight": 0.7,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 22,
+            "model_listing_count": 214,
+            "warnings": [],
+            "explanation_fr": "Ford Fiesta : prix affiché 13199 GBP ; respecte le budget maximal de 18000 GBP ; carburant Diesel demandé ; transmission manuelle (Manual) demandée ; année 2019 ≥ minimum 2016 ; kilométrage 4500 ≤ plafond 50000 miles présumés ; priorité « Économie de carburant », score pondéré 64.8229/100 ; composantes normalisées : price=0.9201 (poids 0.1), mileage=0.9861 (poids 0.1), year=0.9800 (poids 0.1), mpg=0.5137 (poids 0.7) ; meilleure annonce du groupe parmi 22 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 214 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable ford.csv:6803 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Intermédiaire",
+              "mlp": "Intermédiaire"
+            }
+          },
+          {
+            "brand": "Vauxhall",
+            "model": "Corsa",
+            "year": 2016,
+            "mileage": 11842,
+            "fuelType": "Diesel",
+            "transmission": "Manual",
+            "engineSize": 1.3,
+            "mpg": 88.3,
+            "tax": 0,
+            "price": 8998,
+            "source_file": "vauxhall.csv",
+            "source_row": 366,
+            "listing_id": "vauxhall.csv:366",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 64.25894264082292,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9464239826009564,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9633404437784637,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.92,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.5137328339575531,
+                "weight": 0.7,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 17,
+            "model_listing_count": 28,
+            "warnings": [],
+            "explanation_fr": "Vauxhall Corsa : prix affiché 8998 GBP ; respecte le budget maximal de 18000 GBP ; carburant Diesel demandé ; transmission manuelle (Manual) demandée ; année 2016 ≥ minimum 2016 ; kilométrage 11842 ≤ plafond 50000 miles présumés ; priorité « Économie de carburant », score pondéré 64.2589/100 ; composantes normalisées : price=0.9464 (poids 0.1), mileage=0.9633 (poids 0.1), year=0.9200 (poids 0.1), mpg=0.5137 (poids 0.7) ; meilleure annonce du groupe parmi 17 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 28 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable vauxhall.csv:366 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Économique",
+              "mlp": "Économique"
+            }
+          },
+          {
+            "brand": "Vauxhall",
+            "model": "Astra",
+            "year": 2019,
+            "mileage": 10,
+            "fuelType": "Diesel",
+            "transmission": "Manual",
+            "engineSize": 1.6,
+            "mpg": 85.6,
+            "tax": 145,
+            "price": 14999,
+            "source_file": "vauxhall.csv",
+            "source_row": 4824,
+            "listing_id": "vauxhall.csv:4824",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 63.66936158765692,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.908811713016064,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9999721361366444,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.98,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.4968789013732834,
+                "weight": 0.7,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 91,
+            "model_listing_count": 452,
+            "warnings": [],
+            "explanation_fr": "Vauxhall Astra : prix affiché 14999 GBP ; respecte le budget maximal de 18000 GBP ; carburant Diesel demandé ; transmission manuelle (Manual) demandée ; année 2019 ≥ minimum 2016 ; kilométrage 10 ≤ plafond 50000 miles présumés ; priorité « Économie de carburant », score pondéré 63.6694/100 ; composantes normalisées : price=0.9088 (poids 0.1), mileage=1.0000 (poids 0.1), year=0.9800 (poids 0.1), mpg=0.4969 (poids 0.7) ; meilleure annonce du groupe parmi 91 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 452 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable vauxhall.csv:4824 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Intermédiaire",
+              "mlp": "Intermédiaire"
+            }
+          },
+          {
+            "brand": "Volkswagen",
+            "model": "Polo",
+            "year": 2016,
+            "mileage": 6734,
+            "fuelType": "Diesel",
+            "transmission": "Manual",
+            "engineSize": 1.4,
+            "mpg": 83.1,
+            "tax": 0,
+            "price": 9990,
+            "source_file": "vw.csv",
+            "source_row": 8570,
+            "listing_id": "vw.csv:8570",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 62.082750488536156,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9402064569505293,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9791547342251834,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.92,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.4812734082397004,
+                "weight": 0.7,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 20,
+            "model_listing_count": 87,
+            "warnings": [],
+            "explanation_fr": "Volkswagen Polo : prix affiché 9990 GBP ; respecte le budget maximal de 18000 GBP ; carburant Diesel demandé ; transmission manuelle (Manual) demandée ; année 2016 ≥ minimum 2016 ; kilométrage 6734 ≤ plafond 50000 miles présumés ; priorité « Économie de carburant », score pondéré 62.0828/100 ; composantes normalisées : price=0.9402 (poids 0.1), mileage=0.9792 (poids 0.1), year=0.9200 (poids 0.1), mpg=0.4813 (poids 0.7) ; meilleure annonce du groupe parmi 20 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 87 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable vw.csv:8570 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Économique",
+              "mlp": "Économique"
+            }
+          },
+          {
+            "brand": "BMW",
+            "model": "1 Series",
+            "year": 2017,
+            "mileage": 10624,
+            "fuelType": "Diesel",
+            "transmission": "Manual",
+            "engineSize": 1.5,
+            "mpg": 83.1,
+            "tax": 0,
+            "price": 11997,
+            "source_file": "bmw.csv",
+            "source_row": 8235,
+            "listing_id": "bmw.csv:8235",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 62.03652460272816,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9276272493089897,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9671113532859235,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.94,
+                "weight": 0.1,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.4812734082397004,
+                "weight": 0.7,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 123,
+            "model_listing_count": 342,
+            "warnings": [],
+            "explanation_fr": "BMW 1 Series : prix affiché 11997 GBP ; respecte le budget maximal de 18000 GBP ; carburant Diesel demandé ; transmission manuelle (Manual) demandée ; année 2017 ≥ minimum 2016 ; kilométrage 10624 ≤ plafond 50000 miles présumés ; priorité « Économie de carburant », score pondéré 62.0365/100 ; composantes normalisées : price=0.9276 (poids 0.1), mileage=0.9671 (poids 0.1), year=0.9400 (poids 0.1), mpg=0.4813 (poids 0.7) ; meilleure annonce du groupe parmi 123 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 342 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable bmw.csv:8235 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Intermédiaire",
+              "mlp": "Intermédiaire"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Essence automatique équilibrée",
+      "result": {
+        "preferences": {
+          "max_budget_gbp": 25000,
+          "fuel_type": "Petrol",
+          "transmission": "Automatic",
+          "min_year": 2018,
+          "max_mileage": 25000,
+          "priority": "Équilibré"
+        },
+        "catalogue": {
+          "path": "data/processed/mission003_20261129T195903294550Z_cleaned.csv",
+          "sha256": "53e616b54f1f9c281ca843b8230b752becbe28331f673bd3e97d6645c3a487d3",
+          "rows": 97711,
+          "reference_run_id": "mission003_20261129T195903294550Z",
+          "provenance": {
+            "source": "https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes",
+            "api_download": "https://www.kaggle.com/api/v1/datasets/download/adityadesai13/used-car-dataset-ford-and-mercedes",
+            "download_date_local": "2026-11-29",
+            "archive_sha256": "1f1b849d2bf44d084cbc1306477cfec878d7b713dc38db93dcffbea86f9371f5",
+            "version": 3,
+            "license": "CC0: Public Domain",
+            "authentication_required": false,
+            "archive_bytes": 1152744,
+            "transformations": [
+              "CSV bruts inchangés",
+              "Neuf fichiers par marque retenus en mémoire",
+              "Quatre variantes Focus/Classe C exclues de la fusion",
+              "tax(£) renommé tax en mémoire",
+              "Espaces externes des modèles supprimés en mémoire",
+              "Marque et provenance ajoutées en mémoire",
+              "Aucune ligne supprimée"
+            ]
+          }
+        },
+        "eligible_listings": 2007,
+        "eligible_groups": 145,
+        "invalid_base_rows_excluded": 0,
+        "diversity_enabled": true,
+        "diversity_group_fields": [
+          "brand",
+          "model",
+          "year",
+          "fuelType",
+          "transmission"
+        ],
+        "diversity_model_cap": 1,
+        "available_distinct_models": 72,
+        "collapsed_listings": 1935,
+        "representative_rule": "Best score, known weight, lower price, lower mileage, newer year, lexicographic fields and source row",
+        "normalization_bounds": {
+          "price": [
+            450.0,
+            159999.0
+          ],
+          "mileage": [
+            1.0,
+            323000.0
+          ],
+          "year": [
+            1970.0,
+            2020.0
+          ],
+          "mpg": [
+            6.0,
+            166.2
+          ]
+        },
+        "weights": {
+          "price": 0.25,
+          "mileage": 0.25,
+          "year": 0.25,
+          "mpg": 0.25
+        },
+        "message_fr": "Annonces historiques britanniques, pas des offres disponibles aujourd’hui.",
+        "recommendations": [
+          {
+            "brand": "Hyundai",
+            "model": "Ioniq",
+            "year": 2019,
+            "mileage": 1963,
+            "fuelType": "Petrol",
+            "transmission": "Automatic",
+            "engineSize": 1.6,
+            "mpg": 78.5,
+            "tax": 135,
+            "price": 19800,
+            "source_file": "hyundi.csv",
+            "source_row": 76,
+            "listing_id": "hyundi.csv:76",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 82.63014056192841,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.8787206438147528,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9939256777884762,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.98,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.45255930087390767,
+                "weight": 0.25,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 2,
+            "model_listing_count": 2,
+            "warnings": [],
+            "explanation_fr": "Hyundai Ioniq : prix affiché 19800 GBP ; respecte le budget maximal de 25000 GBP ; carburant Essence (Petrol) demandé ; transmission automatique (Automatic) demandée ; année 2019 ≥ minimum 2018 ; kilométrage 1963 ≤ plafond 25000 miles présumés ; priorité « Équilibré », score pondéré 82.6301/100 ; composantes normalisées : price=0.8787 (poids 0.25), mileage=0.9939 (poids 0.25), year=0.9800 (poids 0.25), mpg=0.4526 (poids 0.25) ; meilleure annonce du groupe parmi 2 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 2 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable hyundi.csv:76 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Premium",
+              "mlp": "Premium"
+            }
+          },
+          {
+            "brand": "Volkswagen",
+            "model": "Up",
+            "year": 2018,
+            "mileage": 2154,
+            "fuelType": "Petrol",
+            "transmission": "Automatic",
+            "engineSize": 1.0,
+            "mpg": 68.9,
+            "tax": 145,
+            "price": 9999,
+            "source_file": "vw.csv",
+            "source_row": 12855,
+            "listing_id": "vw.csv:12855",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 82.15296499692437,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9401500479476524,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9933343446883737,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.96,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.3926342072409489,
+                "weight": 0.25,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 1,
+            "model_listing_count": 1,
+            "warnings": [],
+            "explanation_fr": "Volkswagen Up : prix affiché 9999 GBP ; respecte le budget maximal de 25000 GBP ; carburant Essence (Petrol) demandé ; transmission automatique (Automatic) demandée ; année 2018 ≥ minimum 2018 ; kilométrage 2154 ≤ plafond 25000 miles présumés ; priorité « Équilibré », score pondéré 82.1530/100 ; composantes normalisées : price=0.9402 (poids 0.25), mileage=0.9933 (poids 0.25), year=0.9600 (poids 0.25), mpg=0.3926 (poids 0.25) ; source traçable vw.csv:12855 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Économique",
+              "mlp": "Économique"
+            }
+          },
+          {
+            "brand": "Toyota",
+            "model": "Aygo",
+            "year": 2018,
+            "mileage": 3989,
+            "fuelType": "Petrol",
+            "transmission": "Automatic",
+            "engineSize": 1.0,
+            "mpg": 67.0,
+            "tax": 150,
+            "price": 8795,
+            "source_file": "toyota.csv",
+            "source_row": 5197,
+            "listing_id": "toyota.csv:5197",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 81.90308910018126,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9476963189991789,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9876532125486457,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.96,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.38077403245942576,
+                "weight": 0.25,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 15,
+            "model_listing_count": 21,
+            "warnings": [],
+            "explanation_fr": "Toyota Aygo : prix affiché 8795 GBP ; respecte le budget maximal de 25000 GBP ; carburant Essence (Petrol) demandé ; transmission automatique (Automatic) demandée ; année 2018 ≥ minimum 2018 ; kilométrage 3989 ≤ plafond 25000 miles présumés ; priorité « Équilibré », score pondéré 81.9031/100 ; composantes normalisées : price=0.9477 (poids 0.25), mileage=0.9877 (poids 0.25), year=0.9600 (poids 0.25), mpg=0.3808 (poids 0.25) ; meilleure annonce du groupe parmi 15 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 21 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable toyota.csv:5197 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Économique",
+              "mlp": "Économique"
+            }
+          },
+          {
+            "brand": "Skoda",
+            "model": "Citigo",
+            "year": 2018,
+            "mileage": 2343,
+            "fuelType": "Petrol",
+            "transmission": "Automatic",
+            "engineSize": 1.0,
+            "mpg": 65.7,
+            "tax": 145,
+            "price": 8700,
+            "source_file": "skoda.csv",
+            "source_row": 5120,
+            "listing_id": "skoda.csv:5120",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 81.84250317376868,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.9482917473628791,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9927492035579057,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.96,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.37265917602996257,
+                "weight": 0.25,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 3,
+            "model_listing_count": 3,
+            "warnings": [],
+            "explanation_fr": "Skoda Citigo : prix affiché 8700 GBP ; respecte le budget maximal de 25000 GBP ; carburant Essence (Petrol) demandé ; transmission automatique (Automatic) demandée ; année 2018 ≥ minimum 2018 ; kilométrage 2343 ≤ plafond 25000 miles présumés ; priorité « Équilibré », score pondéré 81.8425/100 ; composantes normalisées : price=0.9483 (poids 0.25), mileage=0.9927 (poids 0.25), year=0.9600 (poids 0.25), mpg=0.3727 (poids 0.25) ; meilleure annonce du groupe parmi 3 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 3 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable skoda.csv:5120 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Économique",
+              "mlp": "Économique"
+            }
+          },
+          {
+            "brand": "Ford",
+            "model": "Focus",
+            "year": 2019,
+            "mileage": 11997,
+            "fuelType": "Petrol",
+            "transmission": "Automatic",
+            "engineSize": 1.5,
+            "mpg": 74.3,
+            "tax": 145,
+            "price": 16899,
+            "source_file": "ford.csv",
+            "source_row": 17200,
+            "listing_id": "ford.csv:17200",
+            "currency": "GBP",
+            "mileage_unit": "miles présumés",
+            "match_score": 81.6526446070833,
+            "known_weight": 1.0,
+            "score_components": {
+              "price": {
+                "normalized_score": 0.8969031457420604,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mileage": {
+                "normalized_score": 0.9628605661317837,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "year": {
+                "normalized_score": 0.98,
+                "weight": 0.25,
+                "available_for_scoring": true
+              },
+              "mpg": {
+                "normalized_score": 0.4263420724094881,
+                "weight": 0.25,
+                "available_for_scoring": true
+              }
+            },
+            "similar_listing_count": 95,
+            "model_listing_count": 117,
+            "warnings": [],
+            "explanation_fr": "Ford Focus : prix affiché 16899 GBP ; respecte le budget maximal de 25000 GBP ; carburant Essence (Petrol) demandé ; transmission automatique (Automatic) demandée ; année 2019 ≥ minimum 2018 ; kilométrage 11997 ≤ plafond 25000 miles présumés ; priorité « Équilibré », score pondéré 81.6526/100 ; composantes normalisées : price=0.8969 (poids 0.25), mileage=0.9629 (poids 0.25), year=0.9800 (poids 0.25), mpg=0.4263 (poids 0.25) ; meilleure annonce du groupe parmi 95 annonces éligibles ; alternatives accessibles sans regroupement ; une seule annonce par marque–modèle retenue pour diversifier ; 117 variantes éligibles de ce modèle accessibles sans regroupement ; source traçable ford.csv:17200 ; annonce historique, disponibilité actuelle inconnue.",
+            "predicted_price_categories": {
+              "random_forest": "Intermédiaire",
+              "mlp": "Intermédiaire"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "catalogue_quality": {
+    "catalogue_rows": 97711,
+    "normalization_bounds": {
+      "price": [
+        450.0,
+        159999.0
+      ],
+      "mileage": [
+        1.0,
+        323000.0
+      ],
+      "year": [
+        1970.0,
+        2020.0
+      ],
+      "mpg": [
+        6.0,
+        166.2
+      ]
+    },
+    "mpg_eligible_for_score": 94389,
+    "mpg_unavailable_for_score_by_fuel": {
+      "Hybrid": 3059,
+      "Other": 246,
+      "Diesel": 10,
+      "Electric": 6,
+      "Petrol": 1
+    },
+    "mpg_raw_missing": 0,
+    "diversity_groups_catalogue": 4436
+  },
+  "algorithm_version": "1.1",
+  "reason": "Add one listing per brand-model after first demo showed four Fiesta years among five Diesel results; earlier demo retained unchanged",
+  "optional_inference_models": [
+    "random_forest",
+    "mlp"
+  ],
+  "preserved_hashes": {
+    "data/audit_summary.json": "f3286ff505cfd6d9bce1c1e89f103604bfcfdad5d5d71172b7a1d665f9400786",
+    "data/kaggle_details.json": "25103918e36c70037b107024c2887ce04288e2deaa8c54029380303478bdcda9",
+    "data/kaggle_metadata.json": "5a30c95278064242be53dc22886cb3e96bf15ddde5a8ef6d115cac7f2ea04ba3",
+    "data/provenance.json": "3e15b8442bcefb7f04fd3cfac21002d4f86287519199ad97fac6fe6d8151db14",
+    "data/processed/mission003_20261129T195903294550Z_cleaned.csv": "53e616b54f1f9c281ca843b8230b752becbe28331f673bd3e97d6645c3a487d3",
+    "data/raw/audi.csv": "f41fcda6795e500dbba178e44eefd247cfdcd31e2a564fbea2f8baa327167481",
+    "data/raw/bmw.csv": "7efa367e8c108a7da93490c44a35e4010b8db96c22f3bde5b609562638ea2d98",
+    "data/raw/cclass.csv": "472642980e032eeb7d81a0dd753303ed92b2ffba828bcd62d29b52eaec99f7ae",
+    "data/raw/focus.csv": "8bf935a4f0bd2dce346dc3bfc529bc59548f334bdc6ab7a933ec3f40075c5a41",
+    "data/raw/ford.csv": "48465d469ce740f8ec5e72196b1662145ed7472a764ccf4fde25c0ce0fc2354b",
+    "data/raw/hyundi.csv": "b481695ec0c926dae8f830fa3d786efec3150e0c43e543b6f9a8034e33446eb6",
+    "data/raw/kaggle_dataset.zip": "1f1b849d2bf44d084cbc1306477cfec878d7b713dc38db93dcffbea86f9371f5",
+    "data/raw/merc.csv": "8091d8c75199db371ea61b7387bcfc245fc5ad97af9f2ea6d0570d58782a3fce",
+    "data/raw/skoda.csv": "cf7595b8f9bb1274cee4a56b613d8674cf9c5e6bc15141fdf5e74ffdbd1ee127",
+    "data/raw/toyota.csv": "078f3d68d4583c5a0b0bd8e6fc6a66195d13ccbaf7ddca831a2c249bff20aeda",
+    "data/raw/unclean cclass.csv": "349a3285e1273911e223a526efa03405444db188df274009fcb8c4a7e0c1f464",
+    "data/raw/unclean focus.csv": "6990824f19db544c37e0e00dcb7a0ccd874321d8e3567db54b4d8b3ee16a7a91",
+    "data/raw/vauxhall.csv": "1a09a3440ab93e2532d2e8ba65fe7e0e30d2ba5f244e9ea9c862c24ec325f69d",
+    "data/raw/vw.csv": "f560dc91f9ab752b53fd318e15c9e95a808b51976fbc9e6783da36d33279fbf1",
+    "models/mlp.joblib": "52611efe30dcca8c6d76fa267fb1b674d73bfc9adb268aecd8bb82095fa2a185",
+    "models/random_forest.joblib": "4bf607932a7a30396081802dc5b2da41d0f9ec6f4221d570f41eb5ebe89e7926",
+    "reports/results/mission003_20261129T195903294550Z/artifact_manifest.json": "2f8b047e6e7674334552d19a4c8e94aa06598bec26cd69ec0f943a3c1446701a",
+    "reports/results/mission003_20261129T195903294550Z/cleaning.json": "0dc51907bb6e92ff65f2eaa329212da1e6ffd9537e85489c3152be1f35b53621",
+    "reports/results/mission003_20261129T195903294550Z/cross_validation.json": "06be538b4573a16cfd549e9681097ada713ac4059e13a441fa877563c1251c6d",
+    "reports/results/mission003_20261129T195903294550Z/random_forest.joblib": "4bf607932a7a30396081802dc5b2da41d0f9ec6f4221d570f41eb5ebe89e7926",
+    "reports/results/mission003_20261129T195903294550Z/results.json": "bc0080281b5a969a014c841ca216a14368bae5f2f45c15f48b90a8c42068c3d1",
+    "reports/results/mission003_20261129T195903294550Z/split.json": "523f6f6e06708f6f93f4dd4b395d9db15ff725236f034b1ccf89d20b93787208",
+    "reports/results/mission003_20261129T195903294550Z/test_predictions.csv": "807906eb53e944551c17fc2275638d42d1f279be567121d79b2a052cf5762f83",
+    "reports/results/mission003_20261129T195903294550Z/source_snapshot/manifest.json": "08434e3703528331767188616ce9c75b82e3d2acb3d4362086b28cf4f23d75c2",
+    "reports/results/mission003_20261129T195903294550Z/source_snapshot/requirements.txt": "0343ab9fbe466458b277adc712ff14a551c93ce9b5977eb273121482bff1aa62",
+    "reports/results/mission003_20261129T195903294550Z/source_snapshot/src/dataset_audit.py": "c7e708a31379b7d3b9c315a04ea47a38c0f6eac5580fdd855e2b141189202bea",
+    "reports/results/mission003_20261129T195903294550Z/source_snapshot/src/evaluate.py": "3fb5874d57077092f56c7471690a13807e3831c4841620bdbc544c26b85f0bbc",
+    "reports/results/mission003_20261129T195903294550Z/source_snapshot/src/preprocessing.py": "a333b9fdb6fe6d6391da8eadb208f7ac4ad312988add3dedb5615f854aac777c",
+    "reports/results/mission003_20261129T195903294550Z/source_snapshot/src/train.py": "86bff751f985a768a5271b6fe0352fd56ab946652d503816ad2fea84bf557a03",
+    "reports/results/mission004_20261129T202527903537Z/artifact_manifest.json": "fc8ee036ba3da756e72146734056016d4d80fe458ecbea490db834607dcb25f5",
+    "reports/results/mission004_20261129T202527903537Z/cross_validation.json": "df989f290cc6723b05ef38235e582d6dde89953fc7d2b91ebfb156218dab5ddb",
+    "reports/results/mission004_20261129T202527903537Z/mlp.joblib": "52611efe30dcca8c6d76fa267fb1b674d73bfc9adb268aecd8bb82095fa2a185",
+    "reports/results/mission004_20261129T202527903537Z/observation_alignment.json": "f6848d07658a86a0b5354c8550fe0947d9ecb08eefd836c47d06956874181ee5",
+    "reports/results/mission004_20261129T202527903537Z/results.json": "8083f4c84b5dd33804c6a9a78065dcf5216cd404f711a8704d56b87772ffabc7",
+    "reports/results/mission004_20261129T202527903537Z/test_predictions.csv": "a2227646f1da0c4d96e02dee85e819111fb314e9ca95bdd80dc3c685b3972de9",
+    "reports/results/mission004_20261129T202527903537Z/source_snapshot/mlp_experiment.py": "70829fef84207c316a43bf7c1e52ddcb2d2943ab820438a1a931267fdbe2d6f6",
+    "reports/results/mission004_20261129T202527903537Z/source_snapshot/mlp_figures.py": "137bc6e69ccfab476767d13bd4490df354b9a0a2a5d0ffa1e938dbf88f5bfb6f",
+    "reports/results/mission004_20261129T202527903537Z/source_snapshot/requirements.txt": "0343ab9fbe466458b277adc712ff14a551c93ce9b5977eb273121482bff1aa62"
+  },
+  "source_hashes": {
+    "src/recommend.py": "d50de3e978e0064607fd750e722777effe93d273c912199011c579c3ef5d84aa",
+    "src/recommend_cli.py": "f8ebee09cda1df89c7168866206138028d7e15b5883767fb60680c8737128f64"
+  },
+  "no_training_performed": true,
+  "historical_listings_only": true
+}

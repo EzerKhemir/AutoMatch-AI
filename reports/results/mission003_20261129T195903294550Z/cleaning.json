@@ -1,0 +1,7499 @@
+{
+  "input_rows": 99187,
+  "operations": [
+    {
+      "rule": "exact_duplicates_keep_first",
+      "rows": 1475
+    },
+    {
+      "rule": "exclude_year_outside_1886_2020_or_nonpositive_price_or_negative_mileage",
+      "rows": 1
+    },
+    {
+      "rule": "zero_engine_to_missing_keep_vehicle_including_electric",
+      "rows": 268
+    },
+    {
+      "rule": "year_negative_or_zero_mpg_to_missing",
+      "rows": 0
+    },
+    {
+      "rule": "mileage_negative_or_zero_mpg_to_missing",
+      "rows": 0
+    },
+    {
+      "rule": "engineSize_negative_or_zero_mpg_to_missing",
+      "rows": 0
+    },
+    {
+      "rule": "mpg_negative_or_zero_mpg_to_missing",
+      "rows": 0
+    },
+    {
+      "rule": "tax_negative_or_zero_mpg_to_missing",
+      "rows": 0
+    }
+  ],
+  "removed_rows": [
+    {
+      "source_file": "audi.csv",
+      "source_row": 275,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 766,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 786,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 969,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 992,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 1135,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 1139,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 1148,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 1164,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 1565,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 1566,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 1876,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 1877,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 2289,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 2309,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 2502,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 3224,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 3835,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4039,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4041,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4079,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4117,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4126,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4171,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4221,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4222,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4268,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4452,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4480,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4485,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4504,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4506,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4510,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4516,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4524,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4568,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4569,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4670,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4678,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4779,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4805,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4828,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4829,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4831,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4845,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4939,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4949,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 4998,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5001,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5002,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5003,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5014,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5038,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5089,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5091,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5095,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5102,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5108,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5156,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5171,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5222,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5316,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5488,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5501,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5525,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5532,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5560,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5563,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5565,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5793,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5879,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 5953,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 6101,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 6605,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 6756,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 6772,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 6800,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 6895,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7004,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7433,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7589,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7616,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7618,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7628,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7647,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7661,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7664,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7671,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 7696,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 8281,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 8282,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 8299,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 8300,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 8301,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 8603,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 8654,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 9294,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 9481,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 9510,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 9523,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 9531,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 9552,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "audi.csv",
+      "source_row": 9599,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 176,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 395,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 711,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 959,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1175,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1277,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1278,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1279,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1298,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1364,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1365,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1373,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1374,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1375,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1376,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1377,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1378,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1379,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1380,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1385,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1386,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1387,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1388,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1389,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1390,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1391,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1392,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1393,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1401,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1402,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1403,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1404,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1407,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1408,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1439,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1447,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1449,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1450,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1454,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1455,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1461,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1462,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1463,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1464,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1465,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1466,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1467,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1468,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1475,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1477,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1494,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1507,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1508,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1515,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1518,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1566,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1625,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1626,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1648,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1649,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1690,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1692,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1694,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 1698,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 2053,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 2433,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 2644,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 2722,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 2725,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3033,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3116,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3197,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3635,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3669,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3672,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3698,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3699,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3716,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3745,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3795,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3827,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3962,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3963,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3964,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3965,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 3966,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4042,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4200,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4230,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4231,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4243,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4244,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4245,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4302,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4482,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4719,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 4947,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5005,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5186,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5199,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5200,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5455,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5464,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5472,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5550,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5619,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5819,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 5885,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 6244,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 7174,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 7713,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 7785,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 7810,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 9098,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 9799,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 9942,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "bmw.csv",
+      "source_row": 9945,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 161,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 314,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 351,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 512,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 514,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 558,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 559,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 561,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 1577,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2131,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2132,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2133,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2214,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2655,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2656,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2754,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2987,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2989,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2990,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2992,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2994,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2996,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 2997,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 3041,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 3191,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 3277,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 3434,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 3469,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6032,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6033,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6129,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6175,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6350,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6561,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6770,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6771,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6784,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6816,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 6832,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7015,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7018,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7046,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7055,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7056,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7135,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7602,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7702,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7812,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 7894,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8172,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8268,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8271,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8325,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8348,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8353,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8427,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8428,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8429,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8542,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8544,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8989,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8990,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 8994,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9015,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9016,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9048,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9053,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9236,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9311,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9408,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9484,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9667,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9773,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9797,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9804,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9840,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9846,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9906,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9926,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9930,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9946,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9947,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9948,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9955,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9956,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9957,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9973,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9982,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 9999,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10004,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10029,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10036,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10037,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10063,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10068,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10101,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10233,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10234,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10235,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10236,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10240,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10241,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10248,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10250,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10252,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10257,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10258,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10259,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10269,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10273,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10274,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10276,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10277,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10278,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10279,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10280,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10281,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10282,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10498,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10499,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10500,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 10501,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 11414,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 11435,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 11570,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 11823,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 11830,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 11855,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 11857,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 11891,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 11892,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 12029,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 12493,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 12526,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 13210,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 13419,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 13448,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 13453,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 13454,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 13455,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 13457,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 13458,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 13592,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 14104,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 14512,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 14528,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 14533,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 14551,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 14553,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 14558,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 15123,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 15129,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 15687,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 17610,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 284,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 293,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 507,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 508,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 716,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 717,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 718,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 719,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1002,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1017,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1051,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1131,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1132,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1133,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1374,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1392,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1393,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1429,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1441,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1443,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1684,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1738,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1780,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1799,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1821,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1826,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1829,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1838,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1840,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1841,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1842,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1959,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1960,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 1968,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2079,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2081,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2123,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2164,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2165,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2166,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2316,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2318,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2325,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2372,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2537,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2598,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 2703,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3173,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3273,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3528,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3614,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3629,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3630,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3688,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3689,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3693,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3696,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3697,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3699,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3702,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3711,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3712,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3713,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3714,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3715,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3716,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3717,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3724,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3725,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3734,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3736,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3739,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3740,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3785,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3786,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3787,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3790,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3863,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 3886,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 4145,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 4159,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 4229,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 4379,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 4381,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 4843,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "hyundi.csv",
+      "source_row": 4848,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 495,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 496,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 1330,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 1507,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 1508,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 1616,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 1719,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 1840,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2178,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2434,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2562,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2878,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2925,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2944,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2946,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2947,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2956,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2958,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2962,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2964,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 2965,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3003,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3005,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3012,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3013,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3055,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3098,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3153,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3194,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3195,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3218,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3220,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3222,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3225,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3312,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3314,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3315,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3323,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3339,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3351,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3425,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3464,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 3850,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4028,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4036,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4037,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4038,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4060,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4061,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4178,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4186,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4538,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4621,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4641,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4642,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4708,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4769,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4778,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4836,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4839,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4840,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4868,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4870,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4905,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4923,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4925,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4939,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4961,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4973,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4985,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4986,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4987,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4993,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 4999,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5072,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5110,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5143,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5152,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5159,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5163,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5195,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5196,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5209,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5214,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5240,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5257,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5320,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5321,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5389,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5492,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5595,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5697,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5720,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5722,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5796,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 5956,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6342,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6545,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6546,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6663,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6664,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6666,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6667,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6668,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6669,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6670,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6671,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6679,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6696,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6697,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6698,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6701,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6940,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6941,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6973,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6974,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 6975,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7006,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7045,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7119,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7134,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7157,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7164,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7183,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7196,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7246,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7247,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7248,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7249,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7250,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7252,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7254,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7278,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7384,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7385,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7518,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7534,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7539,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7603,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7676,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7677,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7678,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7707,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7724,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7767,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7798,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7819,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7882,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7883,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7885,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7886,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7906,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 7998,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8017,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8081,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8082,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8120,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8145,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8147,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8182,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8223,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8248,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8249,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8251,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8283,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8288,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8310,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8353,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8354,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8361,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8365,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8366,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8367,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8371,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8372,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8373,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8374,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8375,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8377,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8451,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8460,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8461,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8475,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8476,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8502,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8537,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8578,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8583,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8601,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8622,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8642,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8643,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8645,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8670,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8764,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8767,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8769,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8795,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8819,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8821,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8833,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8834,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8835,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8836,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8837,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8839,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8851,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8852,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8869,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8872,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8873,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8874,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8889,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8923,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8930,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8940,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8941,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 8945,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9037,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9059,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9129,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9131,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9136,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9252,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9253,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9255,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9294,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9304,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9312,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9313,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9318,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9319,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9320,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9328,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9337,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9342,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9349,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9354,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9357,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9366,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9413,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9439,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9462,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9532,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 9886,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10181,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10183,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10191,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10196,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10198,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10200,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10201,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10204,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10205,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10519,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 10520,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 11744,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 12802,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "merc.csv",
+      "source_row": 12803,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 344,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 454,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 650,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 811,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 852,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 861,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 871,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 902,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 919,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 920,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 1254,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 1435,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 1501,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 1729,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 1824,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 2116,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 2139,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 2140,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 2277,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 2408,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 2566,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 2617,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 2749,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3204,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3205,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3214,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3215,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3218,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3219,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3221,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3222,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3224,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3229,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3235,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3236,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3237,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3238,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3239,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3240,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3258,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3259,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3260,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3261,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3273,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3282,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3283,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3284,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3285,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3308,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3310,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3311,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3312,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3314,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3315,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3316,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3318,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3320,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3471,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3648,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3727,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3730,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3763,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 3973,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 4014,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 4162,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 4197,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 4384,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 4428,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 4451,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 4471,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 4478,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 4853,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 5069,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 5232,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 5233,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 5234,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 5235,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 5236,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "skoda.csv",
+      "source_row": 5922,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 180,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 288,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 399,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 400,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 448,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 461,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 462,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 766,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 1180,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 1416,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 1589,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 1966,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 2163,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 2947,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 3179,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 3232,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 3780,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 3838,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 3904,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 3950,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 4061,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 4285,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 4286,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 4303,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 4332,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 4454,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 4518,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 4519,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 4605,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 5086,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 5196,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 5214,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 5344,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 5490,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 5491,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 5495,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 5562,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 6359,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "toyota.csv",
+      "source_row": 6572,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 68,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 128,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 129,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 140,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 141,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 146,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 175,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 177,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 178,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 216,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 217,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 218,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 221,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 264,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 293,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 317,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 318,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 347,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 350,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 353,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 384,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 385,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 395,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 417,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 432,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 435,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 436,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 442,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 443,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 451,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 566,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 591,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 610,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 611,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 670,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 671,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 698,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 704,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 739,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 741,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 742,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 743,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 768,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 769,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 772,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 773,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 774,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 775,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 776,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 777,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 778,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 815,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 862,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 864,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 867,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 880,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 881,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 886,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 953,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1087,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1088,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1091,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1094,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1096,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1097,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1098,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1108,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1109,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1118,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1168,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1169,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1188,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1196,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1197,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1198,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1203,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1204,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1205,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1216,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1217,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1219,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1221,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1237,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1238,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1239,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1240,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1247,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1267,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1268,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1313,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1317,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1330,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1344,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1357,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1362,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1363,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1364,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1365,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1368,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1456,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1457,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1462,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1463,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1484,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1486,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1534,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1590,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1591,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1592,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1634,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1639,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1640,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1701,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1702,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1705,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1724,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1727,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1729,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1730,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1731,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1920,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1921,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 1999,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2038,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2046,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2047,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2048,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2059,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2153,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2202,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2203,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2212,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2213,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2216,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2334,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2335,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2341,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2416,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2418,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2419,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2420,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2437,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2438,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2441,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2444,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2446,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2450,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2452,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2453,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2464,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2469,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2472,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 2510,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3215,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3232,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3233,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3484,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3486,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3587,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3745,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3828,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3839,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3889,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3900,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3901,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3902,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3903,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3909,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3910,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3924,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3952,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3956,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3957,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3958,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3959,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3962,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3978,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3987,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 3992,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4010,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4011,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4061,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4066,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4067,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4068,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4090,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4092,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4095,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4096,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4097,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4098,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4099,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4101,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4115,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4117,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4118,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4119,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4120,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4124,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4127,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4128,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4156,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4161,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4163,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4168,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4169,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4190,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4191,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4192,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4216,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4244,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4268,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4285,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4296,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4297,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4299,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4302,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4324,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4343,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4354,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4359,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4360,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4362,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4373,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4376,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4377,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4381,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4382,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4383,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4384,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4386,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4389,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4392,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4397,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4415,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4416,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4446,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4498,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4499,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4500,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4505,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4516,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4539,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4560,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4568,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4569,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4575,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4577,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4590,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4595,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4598,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4602,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4603,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4605,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4627,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4663,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4664,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4665,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4669,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4720,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4742,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4747,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4749,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4750,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4751,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4754,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4769,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4778,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4782,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4783,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4784,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4785,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4828,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4830,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4831,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4837,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4838,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4852,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4853,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4854,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4856,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4858,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4859,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4865,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4866,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4867,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 4919,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5063,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5068,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5069,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5073,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5172,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5181,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5182,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5184,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5199,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5205,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5206,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5210,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5282,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5316,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5322,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5325,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 5327,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 6043,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 6044,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 6554,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 6716,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 6959,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 6975,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 7078,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 7265,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 7269,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 7965,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 8009,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 8010,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 8061,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 8344,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 8348,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 8407,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 8634,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 8871,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9077,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9122,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9124,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9132,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9149,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9156,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9358,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9742,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9780,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9899,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 9960,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 10068,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 10071,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 10072,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 10127,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 10135,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 10179,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 10197,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 10211,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 10405,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11018,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11238,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11239,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11245,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11246,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11247,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11263,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11282,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11379,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11432,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11557,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11870,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11884,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11885,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 11967,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 12042,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 12484,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 12498,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 12620,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 12636,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13033,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13035,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13036,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13037,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13038,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13039,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13055,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13056,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13057,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13129,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13234,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vauxhall.csv",
+      "source_row": 13523,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 42,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 47,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 48,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 50,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 63,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 64,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 65,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 66,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 72,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 73,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 74,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 75,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 203,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 282,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 283,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 496,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 584,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 835,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 837,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 966,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 968,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 969,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 970,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 971,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 972,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 975,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 993,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1019,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1031,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1037,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1041,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1043,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1054,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1055,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1063,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1069,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1074,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1079,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1198,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1210,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1223,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1228,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1229,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1231,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1233,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1347,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1348,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1357,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1366,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1373,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1385,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1446,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1447,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1455,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1580,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1715,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1726,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1781,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1794,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 1808,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 2106,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 2109,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 2211,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 2445,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 2475,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 2479,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 2671,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 2885,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 2972,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3111,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3112,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3113,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3121,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3526,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3545,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3549,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3555,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3562,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3581,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3618,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3660,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 3984,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 4601,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5643,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5644,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5663,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5668,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5691,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5695,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5696,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5698,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5739,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5757,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5758,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5759,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5762,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5763,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5764,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5765,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5767,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5768,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5769,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5770,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 5782,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6075,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6102,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6272,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6275,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6279,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6281,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6284,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6285,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6288,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6290,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6291,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6293,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6295,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6297,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6301,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6304,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6539,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6551,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6561,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6563,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6663,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6723,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6918,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6990,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6991,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6992,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6993,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6994,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6995,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6996,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 6997,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7004,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7005,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7006,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7007,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7010,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7011,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7021,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7036,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7039,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7040,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7041,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7043,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7044,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7055,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7208,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7408,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7409,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7466,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7487,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7631,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 7967,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 8018,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 8450,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 8607,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 8715,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 8716,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 8720,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 8786,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 8853,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 8914,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 9049,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 9130,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 9242,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 9957,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10122,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10221,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10223,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10224,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10225,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10230,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10232,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10237,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10251,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10262,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10263,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10267,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10268,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10269,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10326,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10344,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10475,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10916,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10917,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 10996,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 11188,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 11608,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 11880,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12021,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12172,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12173,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12174,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12181,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12182,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12183,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12189,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12240,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12251,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12280,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12283,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12284,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12285,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12308,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12328,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12329,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12504,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12559,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12581,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12597,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12621,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12625,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12634,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12637,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12652,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12673,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12688,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12689,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12690,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12692,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12696,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12705,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12706,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12720,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12778,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12779,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12793,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 12811,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13021,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13069,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13438,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13447,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13516,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13517,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13518,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13521,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13559,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13560,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13561,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13687,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13688,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13689,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13698,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13706,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13715,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13724,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13725,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13727,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13865,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13872,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13874,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13875,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 13876,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 14120,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 14175,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 14330,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 14479,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 14497,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 14500,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 14501,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "vw.csv",
+      "source_row": 14695,
+      "reason": "exact_duplicates_keep_first"
+    },
+    {
+      "source_file": "ford.csv",
+      "source_row": 17728,
+      "reason": "invalid_year_price_or_mileage"
+    }
+  ],
+  "zero_engine_by_fuel_after_dedup": {
+    "Petrol": 158,
+    "Diesel": 69,
+    "Hybrid": 38,
+    "Electric": 2,
+    "Other": 1
+  },
+  "zero_engine_examples": [
+    {
+      "brand": "BMW",
+      "model": "i3",
+      "year": 2017,
+      "price": 18999,
+      "transmission": "Automatic",
+      "mileage": 20321,
+      "fuelType": "Electric",
+      "tax": 135,
+      "mpg": 470.8,
+      "engineSize": 0.0,
+      "source_file": "bmw.csv",
+      "source_row": 8377
+    },
+    {
+      "brand": "BMW",
+      "model": "i3",
+      "year": 2016,
+      "price": 18999,
+      "transmission": "Automatic",
+      "mileage": 9990,
+      "fuelType": "Electric",
+      "tax": 0,
+      "mpg": 470.8,
+      "engineSize": 0.0,
+      "source_file": "bmw.csv",
+      "source_row": 8402
+    }
+  ],
+  "suspicious_kept": {
+    "engine_above_8_litres": 0,
+    "mpg_below_5_or_above_200": 101,
+    "mileage_above_300000": 1
+  },
+  "numeric_ranges": {
+    "year": {
+      "min": 1970,
+      "max": 2020
+    },
+    "mileage": {
+      "min": 1,
+      "max": 323000
+    },
+    "engineSize": {
+      "min": 0.6,
+      "max": 6.6
+    },
+    "mpg": {
+      "min": 0.3,
+      "max": 470.8
+    },
+    "tax": {
+      "min": 0,
+      "max": 580
+    },
+    "price": {
+      "min": 450,
+      "max": 159999
+    }
+  },
+  "missing_after_cleaning": {
+    "brand": 0,
+    "model": 0,
+    "year": 0,
+    "mileage": 0,
+    "fuelType": 0,
+    "transmission": 0,
+    "engineSize": 268,
+    "mpg": 0,
+    "tax": 0
+  },
+  "output_rows": 97711
+}

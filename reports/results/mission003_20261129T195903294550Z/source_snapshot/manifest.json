@@ -1,0 +1,14 @@
+{
+  "reason": "Preserve exact source and installed dependency versions supporting the verified Mission 003 run; no earlier artifact replaced",
+  "sha256": {
+    "src/dataset_audit.py": "c7e708a31379b7d3b9c315a04ea47a38c0f6eac5580fdd855e2b141189202bea",
+    "src/evaluate.py": "3fb5874d57077092f56c7471690a13807e3831c4841620bdbc544c26b85f0bbc",
+    "src/preprocessing.py": "a333b9fdb6fe6d6391da8eadb208f7ac4ad312988add3dedb5615f854aac777c",
+    "src/train.py": "86bff751f985a768a5271b6fe0352fd56ab946652d503816ad2fea84bf557a03",
+    "requirements.txt": "0343ab9fbe466458b277adc712ff14a551c93ce9b5977eb273121482bff1aa62",
+    "src/execute_eda.py": "15e0a18c4f69bf813bb44775b09cf3ef0e1a12c7ce57f26538cda906cbef1987",
+    "src/run_tests.py": "357d9039f6bfc7936979344f2d069dec6b961fffcedac70780c137a101f51557",
+    "tests/test_ml_pipeline.py": "215ca3429dbf2c99953493b0fac08f6b5c14e1e46debf929c3b2c8f639f22443",
+    "tests/conftest.py": "07a172e66ddd4e0d8ba923c152a1208c05a029b8e1b90179162b5390903fb3f0"
+  }
+}

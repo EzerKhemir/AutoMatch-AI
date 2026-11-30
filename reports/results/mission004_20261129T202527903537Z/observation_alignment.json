@@ -1,0 +1,15 @@
+{
+  "reference_run_id": "mission003_20261129T195903294550Z",
+  "split_file_sha256": "523f6f6e06708f6f93f4dd4b395d9db15ff725236f034b1ccf89d20b93787208",
+  "cleaned_file_sha256": "53e616b54f1f9c281ca843b8230b752becbe28331f673bd3e97d6645c3a487d3",
+  "train_indices_sha256": "3f50766a64b4ca98eaf022474c148a918e775f7a7f942b27c8744dcfb26805da",
+  "test_indices_sha256": "9f77c0c9580ad6f5ddecb32e7668cc23c4b15869e5bd7d5caf48ef6eacd8d35e",
+  "train_rows": 77705,
+  "test_rows": 20006,
+  "thresholds_gbp": [
+    11000.0,
+    18000.0
+  ],
+  "group_overlap": 0,
+  "identical_ordered_test_observations": true
+}

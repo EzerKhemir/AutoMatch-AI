@@ -1,0 +1,13 @@
+{
+  "reports\\results\\mission003_20261129T195903294550Z\\cleaning.json": "0dc51907bb6e92ff65f2eaa329212da1e6ffd9537e85489c3152be1f35b53621",
+  "reports\\results\\mission003_20261129T195903294550Z\\cross_validation.json": "06be538b4573a16cfd549e9681097ada713ac4059e13a441fa877563c1251c6d",
+  "reports\\results\\mission003_20261129T195903294550Z\\random_forest.joblib": "4bf607932a7a30396081802dc5b2da41d0f9ec6f4221d570f41eb5ebe89e7926",
+  "reports\\results\\mission003_20261129T195903294550Z\\results.json": "bc0080281b5a969a014c841ca216a14368bae5f2f45c15f48b90a8c42068c3d1",
+  "reports\\results\\mission003_20261129T195903294550Z\\split.json": "523f6f6e06708f6f93f4dd4b395d9db15ff725236f034b1ccf89d20b93787208",
+  "reports\\results\\mission003_20261129T195903294550Z\\test_predictions.csv": "807906eb53e944551c17fc2275638d42d1f279be567121d79b2a052cf5762f83",
+  "data\\processed\\mission003_20261129T195903294550Z_cleaned.csv": "53e616b54f1f9c281ca843b8230b752becbe28331f673bd3e97d6645c3a487d3",
+  "reports\\figures\\mission003_20261129T195903294550Z\\comparaison_modeles.png": "83441837d226471a0c0d90048faec3b8b71547997b74cc57dc0c2ed8108f558d",
+  "reports\\figures\\mission003_20261129T195903294550Z\\distribution_classes.png": "c28a4b1681a806b44d846633e036ce4cbfa941692e3f2464d48a0c20516f71b8",
+  "reports\\figures\\mission003_20261129T195903294550Z\\importance_variables.png": "81ea3e4f121c6cba57f80b11e0d6b36a3334faf7d22d7251cc81b28673c97b8c",
+  "reports\\figures\\mission003_20261129T195903294550Z\\matrice_confusion.png": "e5e8bcccd80c088bfc88b7af0c9e9aa35ec673bb1c7de75eea7bf0233e59f18f"
+}
