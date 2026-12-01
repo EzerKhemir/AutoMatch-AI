@@ -23,7 +23,7 @@ kernel_root = ROOT / '.jupyter/kernels'
 kernel = kernel_root / 'automatch'
 kernel.mkdir(parents=True, exist_ok=True)
 (kernel / 'kernel.json').write_text(json.dumps({'argv': [sys.executable, '-m', 'ipykernel_launcher',
-    '-f', '{connection_file}'], 'display_name': 'AutoMatch AI local', 'language': 'python'}), encoding='utf-8')
+    '-f', '{connection_file}'], 'display_name': 'AutoMatch local', 'language': 'python'}), encoding='utf-8')
 path = ROOT / 'notebooks/AutoMatch_AI.ipynb'
 nb = nbformat.read(path, as_version=4)
 nbformat.validate(nb)

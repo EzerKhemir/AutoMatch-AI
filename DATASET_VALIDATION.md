@@ -2,7 +2,7 @@
 
 ## Project and problem
 
-**AutoMatch AI: supervised classification of used-car price segments and transparent vehicle recommendation.**
+**AutoMatch: supervised classification of used-car price segments and transparent vehicle recommendation.**
 The classification task predicts `price_category`; recommendation applies independent constraints and weighted content scores to real listings.
 
 ## Source, license and provenance

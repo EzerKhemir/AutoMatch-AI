@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>AutoMatch · Tableau de bord</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='24' font-weight='700' text-anchor='middle' fill='%23fbf8f0'%3EAM%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">AM</div>
+        <div class="brand-text">
+          <strong>AutoMatch</strong>
+          <span>Tableau de bord local</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <button class="nav-item is-active" data-view="overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>Vue d'ensemble</span>
+        </button>
+        <button class="nav-item" data-view="models">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+          <span>Modèles</span>
+        </button>
+        <button class="nav-item" data-view="segments">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg>
+          <span>Segments</span>
+        </button>
+        <button class="nav-item" data-view="recommender">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.5"/></svg>
+          <span>Recommandations</span>
+        </button>
+        <button class="nav-item" data-view="data">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="3"/><path d="M5 5.5v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/><path d="M5 11.5v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+          <span>Données</span>
+        </button>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-title">
+          <p class="eyebrow" id="view-eyebrow">Vue d'ensemble</p>
+          <h1 id="view-title">AutoMatch</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="status-pill" id="status-pill"><span class="status-dot"></span><span id="status-text">Chargement…</span></span>
+          <button class="btn btn-ghost" id="refresh-btn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 3v6h-6"/></svg>
+            Actualiser
+          </button>
+        </div>
+      </header>
+
+      <main id="view-root">
+        <!-- ============ OVERVIEW ============ -->
+        <section class="view is-active" data-view="overview">
+          <div class="kpi-grid" id="kpi-grid"></div>
+
+          <div class="grid-2">
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Comparaison des modèles</h3>
+                  <p class="card-sub">Jeu de test · 20 006 lignes</p>
+                </div>
+                <div class="segmented" id="metric-switch" role="tablist" aria-label="Métrique"></div>
+              </header>
+              <div class="chart" id="model-chart"></div>
+            </article>
+
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Distribution des classes</h3>
+                  <p class="card-sub">Jeu de test</p>
+                </div>
+              </header>
+              <div id="class-donut"></div>
+            </article>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Importance des variables</h3>
+                  <p class="card-sub">Random Forest · impureté agrégée</p>
+                </div>
+              </header>
+              <div id="feature-importance"></div>
+            </article>
+
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Prix médian par marque</h3>
+                  <p class="card-sub">Catalogue nettoyé · GBP</p>
+                </div>
+              </header>
+              <div id="brand-price"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ============ MODELS ============ -->
+        <section class="view" data-view="models">
+          <article class="card">
+            <header class="card-head">
+              <div>
+                <h3>Métriques de test</h3>
+                <p class="card-sub">Split groupé · aucun groupe partagé entre entraînement et test</p>
+              </div>
+              <span class="badge badge-amber">Meilleur F1 macro · MLP</span>
+            </header>
+            <div id="metrics-table" class="table-wrap"></div>
+          </article>
+
+          <div class="grid-2">
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Matrice de confusion</h3>
+                  <p class="card-sub">Lignes = réel · colonnes = prédit</p>
+                </div>
+                <div class="segmented" id="model-switch" role="tablist" aria-label="Modèle"></div>
+              </header>
+              <div id="confusion-matrix"></div>
+            </article>
+
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Perte d'entraînement MLP</h3>
+                  <p class="card-sub" id="loss-sub">23 époques</p>
+                </div>
+              </header>
+              <div id="loss-chart"></div>
+            </article>
+          </div>
+
+          <div class="grid-2">
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Rapport par classe</h3>
+                  <p class="card-sub" id="class-report-sub">MLP</p>
+                </div>
+              </header>
+              <div id="class-report" class="table-wrap"></div>
+            </article>
+
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Hyperparamètres</h3>
+                  <p class="card-sub">Configuration retenue</p>
+                </div>
+              </header>
+              <div id="hyperparams"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ============ SEGMENTS ============ -->
+        <section class="view" data-view="segments">
+          <div class="threshold-grid" id="threshold-cards"></div>
+
+          <div class="grid-2">
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Répartition entraînement / test</h3>
+                  <p class="card-sub">Seuils ajustés sur l'entraînement uniquement</p>
+                </div>
+              </header>
+              <div id="class-bars"></div>
+            </article>
+
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Distribution des prix</h3>
+                  <p class="card-sub">Catalogue nettoyé · histogramme</p>
+                </div>
+              </header>
+              <div id="price-histogram" class="chart"></div>
+            </article>
+          </div>
+
+          <article class="card">
+            <header class="card-head">
+              <div>
+                <h3>Prix médian par marque</h3>
+                <p class="card-sub">Les marques premium dominent le haut du marché</p>
+              </div>
+            </header>
+            <div id="brand-price-segments"></div>
+          </article>
+        </section>
+
+        <!-- ============ RECOMMENDER ============ -->
+        <section class="view" data-view="recommender">
+          <div class="reco-layout">
+            <article class="card form-card">
+              <header class="card-head">
+                <div>
+                  <h3>Vos préférences</h3>
+                  <p class="card-sub">Contraintes strictes · aucun filtre relâché</p>
+                </div>
+              </header>
+
+              <form id="reco-form" autocomplete="off">
+                <div class="field-grid">
+                  <label class="field">
+                    <span>Budget maximal (GBP)</span>
+                    <input type="number" id="f-budget" min="0" step="any" value="8000" />
+                  </label>
+                  <label class="field">
+                    <span>Carburant</span>
+                    <select id="f-fuel">
+                      <option value="Petrol">Essence (Petrol)</option>
+                      <option value="Diesel">Diesel</option>
+                      <option value="Hybrid">Hybride (Hybrid)</option>
+                      <option value="Electric">Électrique (Electric)</option>
+                      <option value="Other">Autre (Other)</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Transmission</span>
+                    <select id="f-transmission">
+                      <option value="Manual">Manuelle (Manual)</option>
+                      <option value="Automatic">Automatique (Automatic)</option>
+                      <option value="Semi-Auto">Semi-automatique (Semi-Auto)</option>
+                      <option value="Other">Autre (Other)</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Année minimale</span>
+                    <input type="number" id="f-year" min="1886" max="2020" step="1" value="2014" />
+                  </label>
+                  <label class="field">
+                    <span>Kilométrage max (miles)</span>
+                    <input type="number" id="f-mileage" min="0" step="any" value="65000" />
+                  </label>
+                  <label class="field">
+                    <span>Priorité</span>
+                    <select id="f-priority">
+                      <option value="Budget économique">Budget économique</option>
+                      <option value="Économie de carburant">Économie de carburant</option>
+                      <option value="Faible kilométrage">Faible kilométrage</option>
+                      <option value="Véhicule récent">Véhicule récent</option>
+                      <option value="Équilibré">Équilibré</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Nombre de résultats</span>
+                    <input type="number" id="f-top" min="1" max="20" step="1" value="5" />
+                  </label>
+                  <label class="field field-check">
+                    <span>Diversifier</span>
+                    <span class="switch">
+                      <input type="checkbox" id="f-diversity" checked />
+                      <span class="switch-track"><span class="switch-thumb"></span></span>
+                    </span>
+                  </label>
+                </div>
+
+                <div class="form-actions">
+                  <button class="btn btn-primary" type="submit" id="reco-submit">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
+                    Trouver des annonces
+                  </button>
+                  <button class="btn btn-ghost" type="button" id="reco-reset">Réinitialiser</button>
+                </div>
+              </form>
+
+              <div class="demo-block">
+                <p class="demo-title">Profils de démonstration officiels</p>
+                <div class="demo-profiles" id="demo-profiles"></div>
+              </div>
+            </article>
+
+            <div class="reco-results">
+              <div id="reco-summary"></div>
+              <div id="reco-list" class="reco-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ DATA ============ -->
+        <section class="view" data-view="data">
+          <div class="grid-2">
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Provenance</h3>
+                  <p class="card-sub">Source, licence et intégrité</p>
+                </div>
+              </header>
+              <div id="provenance"></div>
+            </article>
+
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Nettoyage</h3>
+                  <p class="card-sub">Journal des opérations déterministes</p>
+                </div>
+              </header>
+              <div id="cleaning"></div>
+            </article>
+          </div>
+
+          <article class="card">
+            <header class="card-head">
+              <div>
+                <h3>Statistiques descriptives</h3>
+                <p class="card-sub">Données fusionnées avant nettoyage</p>
+              </div>
+            </header>
+            <div id="descriptive" class="table-wrap"></div>
+          </article>
+
+          <div class="grid-2">
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Effectifs par marque</h3>
+                  <p class="card-sub">9 fichiers constructeurs</p>
+                </div>
+              </header>
+              <div id="brand-counts"></div>
+            </article>
+
+            <article class="card">
+              <header class="card-head">
+                <div>
+                  <h3>Qualité des données</h3>
+                  <p class="card-sub">Valeurs invalides et manquantes</p>
+                </div>
+              </header>
+              <div id="data-quality"></div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

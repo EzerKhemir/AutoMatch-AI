@@ -1,6 +1,6 @@
-# AutoMatch AI
+# AutoMatch
 
-Supervised classification of used-car price segments and transparent recommendations from real historical UK vehicle listings. The project uses Scikit-learn and a command-line interface; no website is deployed.
+Supervised classification of used-car price segments and transparent recommendations from real historical UK vehicle listings. The project uses Scikit-learn and a command-line interface. A local, read-only dashboard is included for exploration; no public website is deployed.
 
 ## Dataset and provenance
 
@@ -89,6 +89,16 @@ Missing or non-comparable values receive a disclosed neutral contribution of 0.5
 Up to five actual listings are returned with source references, score components and French user-facing explanations.
 Diversity selects the highest-ranked representative per specification group, then one listing per brand-model. Alternatives remain available through `--no-diversity --top 20` or `RecommendationEngine.alternatives()`.
 No constraint is relaxed for an empty result. Optional predicted segments (`--model random_forest`, `mlp` or `both`) never change ranking or budget eligibility.
+
+## Local dashboard (optional)
+
+A read-only dashboard presents the published metrics and reproduces the deterministic recommendation ranking in the browser. It is not deployed, adds no scientific result and requires no additional dependency:
+
+```powershell
+.\.venv\Scripts\python.exe dashboard/server.py --port 8000
+```
+
+Open `http://127.0.0.1:8000/`. The server uses the Python standard library only and exposes the dashboard assets, the cleaned catalogue and the published result artefacts. Model files are not loaded and nothing is written. The live recommender recomputes the documented score, diversity rules and French explanations from `data/processed/mission003_20261129T195903294550Z_cleaned.csv`; predicted price segments are shown only for the three precomputed Mission 005 profiles.
 
 ## Reproducibility
 
